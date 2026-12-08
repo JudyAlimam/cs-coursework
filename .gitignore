@@ -1,0 +1,6 @@
+*.o
+*.exe
+a.out
+subset-sum/subset_sum
+tic-tac-toe/tic_tac_toe
+__pycache__/
